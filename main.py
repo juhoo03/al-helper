@@ -42,8 +42,8 @@ def parse_args() -> argparse.Namespace:
     common_parser.add_argument(
         "--model",
         type=str,
-        default="gpt-4o-mini",
-        help="사용할 AI 모델명 (기본값: gpt-4o-mini)",
+        default="gemini-3-flash",
+        help="사용할 AI 모델명 (기본값: gemini-3-flash)",
     )
     common_parser.add_argument(
         "--temperature",

@@ -14,7 +14,7 @@ class AIClient:
             sys.exit(1)
 
         self.base_url = os.environ.get(
-            "AI_API_BASE_URL", "https://api.openai.com/v1/chat/completions"
+            "AI_API_BASE_URL", "https://copa.codyssey.kr/v1/chat/completions"
         ).strip()
         self.model = model
         self.temperature = temperature
